@@ -16,7 +16,7 @@ This project aims to help Arma 3 mission makers organise, document and share reu
 
 ## Website
 
-https://arma3scripts.gt.tc/
+https://arma3scripts.gt.tc/index.html
 
 ## Contributions
 
